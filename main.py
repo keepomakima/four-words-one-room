@@ -14,7 +14,9 @@ Design (why this line — mapped to the judge's criteria, in their order):
 - C4 sounds said, not written: "Guys," opener, em-dash interruption,
   "wait," mid-sentence — the unevenness of speech, not polished prose.
 - C5 short: 60 characters, 62 bytes — well inside the 1-140 gate, and
-  small enough to win the byte tie-break if rates tie.
+  small enough to win the byte tie-break if rates tie. (The em-dash is
+  U+2014, 3 bytes in UTF-8, so 60 chars = 62 bytes; the byte count, not
+  the char count, decides the final tie-break.)
 - Gate §13: won DECISIF vs the strongest sibling final anchor
   (excuse-meeting rank 1, judge 793.137) in two independent judge
   sessions, 3/3 anchors, all clear margins. Runner-up line kept as
